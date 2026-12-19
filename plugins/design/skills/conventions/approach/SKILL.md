@@ -34,7 +34,7 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Following accepted designs
 
 - Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
-- Refining code that an accepted design covers, such as a fix, polish or a detail that follows a decision already made, needs no new acceptance and no design edit. Ask the user only about a decision they haven't made, and before the code.
+- Refining code that an accepted design covers, such as a fix, polish or a detail that follows a decision already made, needs no new acceptance, even where a design not yet built gains a line recording it. Ask the user only about a decision they haven't made, and before the code.
 - A Built design is a record of what was accepted and binds no later change: start from the docs.
 - Link, in every pull request, each design the change follows.
 
@@ -45,9 +45,11 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Once built
 
 - Each step updates the project's docs for what it shipped, in the present tense, written from the code as built rather than copied from the design, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
-- The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, with its requirements page once no unbuilt design links it. That mark is their last edit: each stays as a snapshot, changed only to repair a broken link. A design kept outside the repository follows that place's lifecycle.
-- Delete a design abandoned before it is built, with the links to it, and its requirements page once no other design links it.
-- Give a later change to what was built its own design where its level needs one, starting from the docs, and leave the Built one unchanged.
+- The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, and its requirements page with it once no unbuilt design links it.
+- A Built design is a snapshot of what was accepted, and stays one wherever it is kept: in the repository, or in a team's home such as Notion or Confluence, under that place's word for done. Never update it.
+- Delete a design abandoned before it is built, with the links to it, and its requirements page once no other design links it. Outside the repository, follow that place's lifecycle.
+- A bug fix or refinement of what was built changes the code, and the docs where behaviour changes, never the design.
+- Give a later change to what was built its own design where its level needs one, starting from the docs.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
@@ -57,4 +59,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that refining covered code asked for no new acceptance; that the pull request completing a design marked it Built; and that no later change edited a Built one.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that refining covered code asked for no new acceptance; that the pull request completing a design marked it Built; and that no later change, a bug fix included, edited a Built one, in the repository or outside it.

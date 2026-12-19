@@ -33,7 +33,7 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Following accepted designs
 
-- Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
+- Follow and link every accepted design, not yet Built, that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
 - A fix, polish or detail that follows a decision already made needs no new acceptance of the design that made it. Ask the user only about a decision they haven't made, and before the code.
 - Link, in every pull request, each design the change follows.
 
@@ -45,8 +45,8 @@ Owns what a design is and contains at each level, its status words, following ac
 
 - Each step updates the project's docs for what it shipped, in the present tense, written from the code as built, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
 - The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, with its requirements page once no unbuilt design links it.
-- Never update a Built design or requirements page, wherever it is kept: it records what was accepted and binds no later change. A later fix changes the code, and the docs where behaviour changes.
-- Delete a design abandoned before it is built, with the links to it, and its requirements page if no other design links it. Outside the repository, follow that place's lifecycle.
+- From the merge that marks it, never update a Built design or requirements page, wherever it is kept: it records what was accepted and binds no later change. A later fix changes the code, and the docs where behaviour changes.
+- Delete a design abandoned before it is built, with the links to it, and its requirements page if no other design links it. Where only Built designs still link that page, restore it to what they were built from and mark it Built. Outside the repository, follow that place's lifecycle.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
 
 ```text

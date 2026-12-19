@@ -35,7 +35,6 @@ Owns what a design is and contains at each level, its status words, following ac
 
 - Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
 - Refining code that an accepted design covers, such as a fix, polish or a detail that follows a decision already made, needs no new acceptance, even where a design not yet built gains a line recording it. Ask the user only about a decision they haven't made, and before the code.
-- A Built design is a record of what was accepted and binds no later change: start from the docs.
 - Link, in every pull request, each design the change follows.
 
 ### Changing the plan
@@ -46,10 +45,9 @@ Owns what a design is and contains at each level, its status words, following ac
 
 - Each step updates the project's docs for what it shipped, in the present tense, written from the code as built rather than copied from the design, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
 - The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, and its requirements page with it once no unbuilt design links it.
-- A Built design is a snapshot of what was accepted, and stays one wherever it is kept: in the repository, or in a team's home such as Notion or Confluence, under that place's word for done. Never update it.
-- Delete a design abandoned before it is built, with the links to it, and its requirements page once no other design links it. Outside the repository, follow that place's lifecycle.
-- A bug fix or refinement of what was built changes the code, and the docs where behaviour changes, never the design.
-- Give a later change to what was built its own design where its level needs one, starting from the docs.
+- A Built design is a snapshot of what was accepted, wherever it is kept, in the repository or in a team's home outside it, under that place's word for done. It binds no later change, and nothing updates it, a bug fix or refinement included: those change the code, and the docs where behaviour changes. A link in it that goes dead stays.
+- Delete a design abandoned before it is built, with the links to it from pages that aren't Built, and its requirements page once no other design links it. Where only Built designs still link that page, mark it Built in the same pull request. Outside the repository, follow that place's lifecycle.
+- Give a later change to what was built its own design where its level needs one, starting from the docs, not the Built design.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."

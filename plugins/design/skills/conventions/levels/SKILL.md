@@ -32,13 +32,13 @@ Judge a change by what it is and by these factors:
 
 - Judge the level yourself from the table, at or above every floor, and state it as [design:level-line](../level-line/SKILL.md) says.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design, not yet Built, that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 
 - Before a brief or full design is first accepted, do only research, spikes and the documents; code follows acceptance.
 - Only the user accepts a document, and only that acceptance sets Accepted. Where the confirmation channel records acceptance, its record names exactly the content accepted, and the page's status row mirrors it; otherwise acceptance is the user's explicit go.
-- A requirements page or design whose requirements or approach change after acceptance returns to Proposed, and its pull request lists the change. Code that follows the change waits until the user accepts it again; other code goes on. A line that only records a detail following a decision already made changes neither, and needs no new acceptance.
+- A requirements page or design whose requirements or approach change after acceptance returns to Proposed, and its pull request lists the change. Code that follows the change waits until the user accepts it again; other code goes on.
 
 ### Changing level
 

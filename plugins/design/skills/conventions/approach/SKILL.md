@@ -33,8 +33,8 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Following accepted designs
 
-- Follow and link every accepted design, not yet Built, that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
-- Refining code that an accepted or Built design covers, such as a fix, polish or a detail that follows a decision already made, needs no new design or acceptance and no floor applies to it, even where a design not yet built gains a line recording it. Ask the user only about a decision they haven't made, and before the code.
+- Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
+- A fix, polish or detail that follows a decision already made needs no new acceptance of the design that made it. Ask the user only about a decision they haven't made, and before the code.
 - Link, in every pull request, each design the change follows.
 
 ### Changing the plan
@@ -43,11 +43,11 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Once built
 
-- Each step updates the project's docs for what it shipped, in the present tense, written from the code as built rather than copied from the design, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
-- The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, and its requirements page with it once no unbuilt design links it.
-- A Built design or requirements page is a snapshot of what was accepted, wherever it is kept, in the repository or in a team's home outside it, under that place's word for done. It binds no later change, and nothing updates it, a bug fix or refinement included: those change the code, and the docs where behaviour changes. A link in it that goes dead stays, and a link check warns about it instead of failing.
-- Delete a design abandoned before it is built, and its requirements page once no other design links it, with the links to each from pages that aren't Built. Where only Built designs still link that page, put back its last accepted text and mark it Built in the same pull request. Outside the repository, follow that place's lifecycle.
-- Give a later change to what was built its own design where its level needs one, starting from the docs, not the Built design.
+- Each step updates the project's docs for what it shipped, in the present tense, written from the code as built, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
+- The pull request that completes the last step, the cutover's when it goes through an integration branch, marks the design Built once it is Accepted and the docs say how it works and how to run and roll it back, with its requirements page once no unbuilt design links it.
+- Never update a Built design or requirements page, wherever it is kept: it records what was accepted and binds no later change. A later fix changes the code, and the docs where behaviour changes.
+- Delete a design abandoned before it is built, with the links to it, and its requirements page if no other design links it. Outside the repository, follow that place's lifecycle.
+- Give a later change to what was built its own design where its level needs one, starting from the docs.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
@@ -57,4 +57,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that refining covered code asked for no new acceptance; that the pull request completing a design marked it Built; and that no later change, a bug fix included, edited a Built one, in the repository or outside it.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that the pull request completing a design marked it Built; and that no later change edited a Built page.

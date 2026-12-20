@@ -5,7 +5,7 @@ description: Use when writing, reviewing or updating a design, checking its stat
 
 # Design approach
 
-Owns what a design is and contains at each level, its status words, following accepted designs, changing it before it is built, the docs each step updates, and deleting it once built.
+Owns what a design is and contains at each level, its status words, linking the accepted designs a change follows, changing it before it is built, the docs each step updates, and deleting it once built.
 
 - A design is the plan of how a change will work, written before the build for the user to read and accept. Write it as a requirements page is written: plain prose and tables, in the present tense, as the system will work once built.
 - State only the current plan. A design holds no change log, no list of designs it departs from and no reversed or superseded marks.
@@ -31,9 +31,8 @@ Owns what a design is and contains at each level, its status words, following ac
 
 - A design's status, and its requirements', is **Proposed** until the user accepts it, then **Accepted**. Only the user's acceptance sets Accepted, as `design:levels` says.
 
-### Following accepted designs
+### Linking accepted designs
 
-- Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
 - Link, in every pull request, each design the change follows.
 
 ### Changing the plan

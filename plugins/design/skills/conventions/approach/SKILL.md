@@ -33,7 +33,7 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Following accepted designs
 
-- Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
+- Judge what the accepted designs a change follows, as `design:level-line` says, leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
 - Link, in every pull request, each design the change follows.
 
 ### Changing the plan

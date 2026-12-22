@@ -30,7 +30,7 @@ Judge a change by what it is and by these factors:
 
 ### Choosing the level
 
-- Judge the level yourself from the table, at or above every floor, and state it as [design:level-line](../level-line/SKILL.md) says.
+- Judge the level yourself from the table, at or above every floor, and state it as [design:preflight](../preflight/SKILL.md) says.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
 - A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
 

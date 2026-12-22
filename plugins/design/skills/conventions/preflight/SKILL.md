@@ -1,11 +1,11 @@
 ---
-name: level-line
+name: preflight
 description: Use when starting, resuming, building, delegating or handing off any change, to state its design level before the first edit and follow the accepted designs it builds.
 metadata:
   always-on: true
 ---
 
-# Level line
+# Preflight
 
 Owns the line that states a change's level before its first edit, and following the accepted designs it builds.
 

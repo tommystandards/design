@@ -9,7 +9,7 @@ metadata:
 
 Owns the line that states a change's level before its first edit, and following the accepted designs it builds.
 
-- Before the first edit of any change, read the accepted designs that decide any of it, and check each part they decide against the change's requirements and every decision the user made since accepting it: a part these contradict is a departure, researched as new work.
+- Before the first edit of any change, read the accepted designs, not yet built, that decide any of it, and check each part they decide against the change's requirements and every decision the user made since accepting it: a part these contradict is a departure, researched as new work.
 - Then judge the level of the rest, departures included, as [design:levels](../levels/SKILL.md) says, none when nothing is left and the change departs from none of them, and state it in one line, naming what the change is, its deciding factors, any floor and those designs.
 - Build to them. Where you can't build to one, stop and change it as [design:approach](../approach/SKILL.md) says before departing from it. Give their paths or links, and the user's decisions since, to anyone you delegate or hand the build to.
 - At none, start without asking.

@@ -1,16 +1,18 @@
 {
   "extraKnownMarketplaces": {
-    "tjentic": {
+    "tommystandards": {
       "source": {
         "source": "github",
-        "repo": "tjentic/marketplace"
+        "repo": "tommystandards/marketplace"
       }
     }
   },
   "enabledPlugins": {
-    "documentation@tjentic": true,
-    "template@tjentic": true,
-    "personal@tjentic": true,
-    "design@tjentic": true
+    "documentation@tommystandards": true,
+    "template@tommystandards": true,
+    "design@tommystandards": true,
+    "agent@tommystandards": true,
+    "dev@tommystandards": true,
+    "github@tommystandards": true
   }
 }

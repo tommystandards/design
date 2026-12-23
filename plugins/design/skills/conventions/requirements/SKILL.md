@@ -1,6 +1,6 @@
 ---
 name: requirements
-description: Use when writing or reviewing the what and why of a change or a product, a requirements page or a vision page.
+description: "Use when writing or reviewing requirements, acceptance criteria or a vision page: the what and why of a change or product."
 ---
 
 # Requirements
@@ -13,14 +13,14 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Who it's for**: the users, readers or consumers affected.
   - **Goals**, as outcomes someone can observe.
   - **Non-goals**: what a reader might expect that is out.
-  - **Constraints**, such as working without a harness, on Windows, or offline.
+  - **Constraints**, such as working on Windows or offline.
   - **Done when**: acceptance checks a person can observe, from which the design's tests come.
   - **Blast radius and proposed level**, naming what the change is and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
 - Keep requirements to the what: modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
 - Fit a full level's requirements on two pages. A brief's are the first half of its page, a few bullets under each part.
-- Requirements are proposed, accepted as `design:levels` says, then frozen with their design once it is built, using the status words of `design:approach`.
+- Requirements take the status words of `design:approach`, are accepted as `design:levels` says, and are deleted as `design:approach` says.
 
 ### The vision
 
@@ -28,12 +28,12 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 - Change the vision only by its owner's dated decision. It has no design status.
 
 ```text
-Problem: the status command prints only text, so the shell prompt parses it and breaks on every wording change.
-Goals: a script reads the session state without parsing prose.
-Non-goals: a stable schema for every field.
-Done when: `mytool status --json | jq .state` prints the state; the text output is unchanged.
-Level: brief (a new JSON output for the status command, with several reasonable formats, and scripts will depend on the one chosen, B2).
-Design, not requirements: "Add a serde_json Serialize impl to SessionView".
+Problem: reports can only be read in the tool, so analysts retype them into spreadsheets.
+Goals: an analyst opens a report in their own tools without retyping it.
+Non-goals: importing edited reports back.
+Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact.
+Level: brief (a new export feature with several candidate file formats to research; reverts cleanly, B1).
+Design, not requirements: "Add a csv crate and an Exporter trait".
 ```
 
 ## Check

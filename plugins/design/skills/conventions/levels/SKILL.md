@@ -21,8 +21,8 @@ Judge a change by what it is and by these factors:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief and full rows, whoever depends on it (B2, B4): every story, task, bug and fix with one clear approach, a typo, a docs fix, a test, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
-| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature, a large refactor or a story with many design choices, and needs research into several reasonable approaches: a new subsystem, or a feature whose dependency or file format has several candidates. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
+| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief and full rows, whoever depends on it (B2, B4): every story, task, bug and fix, whatever its design choices, a typo, a docs fix, a test, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature or a large refactor and needs research into several reasonable approaches: a new subsystem, or a feature whose dependency or file format has several candidates. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
@@ -30,6 +30,8 @@ Judge a change by what it is and by these factors:
 
 ### Choosing the level
 
+- Take whether a change is a feature or a story, task, bug or fix from its work item, otherwise from the user's words.
+- A change whose whole approach the user stated or agreed in conversation needs no brief, unless the user asked for or confirmed one or a floor requires one; record the decision in its work item or pull request.
 - Judge the level yourself from the table, at or above every floor, and state it as [design:preflight](../preflight/SKILL.md) says.
 - A change that adds no approach, and no effect under B1, B3 or B5, beyond what an accepted design decided, built or not, such as a fix or refinement, is level none, meets every floor and needs no design edit or new acceptance.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
@@ -55,4 +57,4 @@ Judge a change by what it is and by these factors:
 
 ## Check
 
-Check that the level was at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature, large refactor or story with many design choices, needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that each document lives in the place the project or a selected plugin names, otherwise in `designs/`, and never inside `docs/`; that at brief or full, code beyond a spike followed acceptance; that a change to what was accepted was accepted again before code that follows it; and that work found to meet a higher level's row was dealt with before more code.
+Check that the level was at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature or large refactor needing research into several approaches that the user hadn't settled, that a settled approach is recorded in the work item or pull request, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that each document lives in the place the project or a selected plugin names, otherwise in `designs/`, and never inside `docs/`; that at brief or full, code beyond a spike followed acceptance; that a change to what was accepted was accepted again before code that follows it; and that work found to meet a higher level's row was dealt with before more code.

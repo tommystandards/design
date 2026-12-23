@@ -33,9 +33,8 @@ Judge a change by what it is and by these factors:
 - Take whether a change is a feature or a story, task, bug or fix from its work item, otherwise from the user's words.
 - A change whose whole approach the user stated or agreed in conversation needs no brief, unless the user asked for or confirmed one or a floor requires one; record the decision in its work item or pull request.
 - Judge the level yourself from the table, at or above every floor, and state it as [design:preflight](../preflight/SKILL.md) says.
-- A change that adds no approach, and no effect under B1, B3 or B5, beyond what an accepted design decided, built or not, such as a fix or refinement, is level none, meets every floor and needs no design edit or new acceptance.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. A fix or refinement of code built from one is level none whatever the floor, while it keeps that code's current approach and adds no effect under B1, B3 or B5. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 

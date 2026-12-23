@@ -5,13 +5,14 @@ description: Use when writing, reviewing or updating a design, checking its stat
 
 # Design approach
 
-Owns what a design is and contains at each level, its status words, following accepted designs, changing it before it is built, the docs each step updates, and deleting it once built.
+Owns what a design is and contains at each level, its status words, linking the accepted designs a change follows, changing it before it is built, the docs each step updates, and deleting it once built.
 
 - A design is the plan of how a change will work, written before the build for the user to read and accept. Write it as a requirements page is written: plain prose and tables, in the present tense, as the system will work once built.
 - State only the current plan. A design holds no change log, no list of designs it departs from and no reversed or superseded marks.
 
 ### Contents
 
+- Open a full design with its **high-level design**: how it works in a few lines, not its problem or goals; its main diagram, where it has one; and one row for each decision that is B1 no, B3 yes or B5 yes in `design:levels`, changes what a user sees, costs money or reverses a principle or accepted decision. None of these sits only in the detail below, which agrees with the high-level design.
 - A full design covers each of these in plain words, with a reason beside every part, rule and decision, laid out as the project's documentation convention says:
   - **The boundary**: what is inside the change, what is outside it, and what it talks to.
   - **The plan**: the mechanism, with each rule and why it holds.
@@ -31,14 +32,14 @@ Owns what a design is and contains at each level, its status words, following ac
 
 - A design's status, and its requirements', is **Proposed** until the user accepts it, then **Accepted**. Only the user's acceptance sets Accepted, as `design:levels` says.
 
-### Following accepted designs
+### Linking accepted designs
 
-- Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
 - Link, in every pull request, each design the change follows.
 
 ### Changing the plan
 
-- When the approach changes before the design is built, including through review or a change that departs from it, rewrite the design so it states the current plan, before the code, and list the change in the pull request for the user's acceptance, as `design:levels` says.
+- When the approach changes before the design is built, including through review or a change that departs from it, rewrite the design so it states the current plan, before the code.
+- A pull request that edits a design names each design file, each changed decision in plain words and, for a full design, whether its high-level design changed. Acceptance follows `design:levels`.
 
 ### Once built
 
@@ -55,4 +56,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it as "Once built" says.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that a full design's high-level design holds every decision listed for it and the detail contradicts none of it; that a pull request editing a design says what changed as "Changing the plan" asks; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it as "Once built" says.

@@ -12,7 +12,7 @@ config:
 flowchart TB
     User([User]):::outside
     Agent([Agent]):::outside
-    subgraph Pub[design-standards]
+    subgraph Pub[tommystandards/design]
         Skills[The design plugin's conventions and task]:::inside
     end
     Layers[Other selected plugins]:::outside
@@ -34,18 +34,18 @@ flowchart TB
 | 3 | The agent judges none, brief or full, and writes the requirements and the design where the project keeps them |
 | 4 | Only the user confirms a brief or full level and accepts its pages, and TJentic records both where it runs. Level none needs no confirmation |
 
-To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tommystandards/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
+To start, select `design@tommystandards` from the [tommystandards marketplace](https://github.com/tommystandards/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
 
 Then ask for any change: the agent states its level before the first edit, and `design:write` takes it from there.
 
 ## Using the skills
 
-Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence.
+Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence, except that no requirements or design page lives under `docs/`, as [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) says.
 
 | Skill | Kind | What it covers |
 | --- | --- | --- |
 | [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by what the change is and its blast radius; where the pages live; who chooses; acceptance; changing level |
-| [`design:level-line`](plugins/design/skills/conventions/level-line/SKILL.md) | Convention | The one line that states a change's level before its first edit, always in an agent's instructions where its tooling reads `always-on` |
+| [`design:preflight`](plugins/design/skills/conventions/preflight/SKILL.md) | Convention | The one line that states a change's level before its first edit, and following and passing on the accepted designs it builds, always in an agent's instructions where its tooling reads `always-on` |
 | [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why of a change, and the vision |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and deleting it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |
@@ -61,4 +61,4 @@ This repository follows the [publisher layout](https://github.com/tommystandards
 
 ## Contributing
 
-Follow the [plugin scope rule](https://github.com/tommystandards/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and source in the commit and pull request.
+Follow the [plugin scope rule](https://github.com/tommystandards/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, as [template:writing](https://github.com/tommystandards/plugin-template/blob/main/plugins/template/skills/conventions/writing/SKILL.md) says, with its reason and source in the commit and pull request.

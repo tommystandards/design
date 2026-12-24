@@ -8,7 +8,8 @@ description: "Use when writing or reviewing requirements, acceptance criteria or
 Owns the words "requirements" and "design", what a requirements page and a vision contain, and the lifecycle of each.
 
 - Call the what and why **requirements** and the how **design** in every document, in place of "PRD", "spec", "proposal" or "RFC".
-- A requirements page covers each of these, in plain words:
+- A requirements page covers each of these, in plain words and short bullets:
+  - **The main diagram** of what takes part and what moves between them, as its users see it, or why it has none. A brief has one for both halves.
   - **The problem**, with evidence: what breaks today, an incident or a measurement.
   - **Who it's for**: the users, readers or consumers affected.
   - **Goals**, as outcomes someone can observe.
@@ -18,8 +19,8 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Blast radius and proposed level**, naming what the change will build, its size and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
-- Keep requirements to the what: modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
-- Fit a full level's requirements on two pages. A brief's are the first half of its page, a few bullets under each part.
+- Keep requirements to the what, with a code block of what its users will meet, such as the command, its output or a setting, where that tells it better than words. Modules, types, libraries and files its users don't meet belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
+- Fit a full level's requirements on two pages, counted as `design:approach` counts a design. A brief's are the first half of its page, a few bullets under each part.
 - Requirements are accepted as `design:levels` says, and take the status words of `design:approach` and its rules for a page once built or dropped.
 
 ### The vision
@@ -38,4 +39,4 @@ Design, not requirements: "Add a csv crate and an Exporter trait".
 
 ## Check
 
-Check that a requirements page covers each part and names no module, type, library or file except as a constraint, and that the vision is the root `VISION.md`, dates each standing decision and holds no design status or build plan.
+Check that a requirements page covers each part and names no module, type, library or file except as a constraint or something its users meet, and that the vision is the root `VISION.md`, dates each standing decision and holds no design status or build plan.

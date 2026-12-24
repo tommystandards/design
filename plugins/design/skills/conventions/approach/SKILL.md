@@ -7,13 +7,14 @@ description: Use when writing, reviewing or updating a design, checking its stat
 
 Owns what a design is and contains at each level, its status words, linking the accepted designs a change follows, changing it before it is built, the docs each step updates, and freezing it once built.
 
-- A design is the plan of how a change will work, written before the build for the user to read and accept. Write it as a requirements page is written: plain prose and tables, in the present tense, as the system will work once built.
+- A design is the plan of how a change will work, written before the build for the user to read and accept, and the template the build starts from. Tell it as a story, in the present tense, as the system will work once built, in plain words, short bullets and tables. Use a diagram or a code snippet wherever it tells a part better than words, and neither for its own sake.
 - State only the current plan. A design holds no change log, no list of designs it departs from and no reversed or superseded marks.
 
 ### Contents
 
-- Open a full design with its **high-level design**: how it works in a few lines, not its problem or goals; its main diagram, or why it has none; and one row for each decision that is B1 no, B3 yes or B5 yes in `design:levels`, changes what a user sees, costs money or reverses a principle or accepted decision. None of these sits only in the detail below, which agrees with the high-level design.
-- A full design covers each of these in plain words, with a reason beside every part, rule and decision, laid out as the project's documentation convention says:
+- Open a full design with its **high-level design**: how it works in a few lines, not its problem or goals; its main diagram, or why it has none; its key code, or why it has none; and one row for each decision that is B1 no, B3 yes or B5 yes in `design:levels`, changes what a user sees, costs money or reverses a principle or accepted decision. None of these sits only in the detail below, which agrees with the high-level design.
+- The **key code** is what the agent building the change must get right, always shown as code in the project's own language: the file layout, with what each new or changed file owns, and the types, signatures, settings, commands or stored data the rest of the change depends on. Leave out code the build can settle by itself. A change to the key code that alters no row of the decisions table counts as a change to the detail.
+- A full design covers each of these, with a reason of a few words beside each part, rule and decision, laid out as the project's documentation convention says:
   - **The boundary**: what is inside the change, what is outside it, and what it talks to.
   - **The plan**: the mechanism, with each rule and why it holds.
   - **The decisions**: each marked decided or undecided, with the options considered, the one chosen and why, and what was given up.
@@ -25,8 +26,8 @@ Owns what a design is and contains at each level, its status words, linking the 
   - **The open questions**, each with someone who will answer it.
   - **The status**, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
 - Link the requirements, which alone state the why.
-- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines, not counting its main diagram with the diagram's table and spec: a table of facts, the main diagram or why it has none, the requirements, the approach, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them.
-- Answer, in the design, the design checklist of every plugin the repository selects, such as `rust:design-checklist`. A brief answers the items the change touches, one line each, and says "unchanged" for the rest in one line. A full design answers every item or says why it doesn't apply.
+- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines: a table of facts, the main diagram or why it has none, the requirements, the approach, which opens with the key code or why it has none, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them. Neither length counts code blocks or the main diagram with its table and spec.
+- Answer, in the design, the design checklist of every plugin the repository selects, such as `rust:design-checklist`. A brief answers the items the change touches, one line each, and says "unchanged" for the rest in one line. A full design answers every item or says why it doesn't apply. The key code answers each item it shows; fold the other answers in a `<details>` block.
 
 ### Status
 
@@ -58,4 +59,4 @@ A later bug fix changes the code, and that README where behaviour changes.
 
 ## Check
 
-Check that a design covers what its level needs, has its main diagram or says why it has none, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that a full design's high-level design holds every decision listed for it and the detail contradicts none of it; that a pull request editing a design says what changed as "Changing the plan" asks; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that the docs match the code as built; that each page whose last part shipped was marked Built; and that no change edited a Built page.
+Check that a design covers what its level needs, has its main diagram and its key code or says why it has none, holds no diagram or code that tells nothing the words don't, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that a full design's high-level design holds every decision listed for it and the detail contradicts none of it; that a pull request editing a design says what changed as "Changing the plan" asks; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that the docs match the code as built; that each page whose last part shipped was marked Built; and that no change edited a Built page.

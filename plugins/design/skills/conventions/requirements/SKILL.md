@@ -15,7 +15,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Non-goals**: what a reader might expect that is out.
   - **Constraints**, such as working on Windows or offline.
   - **Done when**: acceptance checks a person can observe, from which the design's tests come.
-  - **Blast radius and proposed level**, naming what the change is and the factors in `design:levels`.
+  - **Blast radius and proposed level**, naming what the change will build, its size and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
 - Keep requirements to the what: modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
@@ -29,10 +29,10 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 
 ```text
 Problem: reports can only be read in the tool, so analysts retype them into spreadsheets.
-Goals: an analyst opens a report in their own tools without retyping it.
+Goals: an analyst opens a report in their own tools without retyping it, on demand or by mail on a schedule.
 Non-goals: importing edited reports back.
-Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact.
-Level: brief (a new export feature with several candidate file formats to research; reverts cleanly, B1).
+Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact, and a scheduled export arrives by mail.
+Level: brief (exports a report, schedules exports and mails them; large, the file format is open; reverts cleanly, B1).
 Design, not requirements: "Add a csv crate and an Exporter trait".
 ```
 

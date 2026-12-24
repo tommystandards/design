@@ -11,7 +11,7 @@ Owns the line that states a change's level before its first edit, and following 
 
 - Before the first edit of any change, read the accepted designs, not yet built, that decide any of it, and check each part they decide against the change's requirements and every decision the user made since accepting it: a part these contradict is a departure, researched as new work.
 - Then judge the level of the rest, departures included, as [design:levels](../levels/SKILL.md) says, none when nothing is left and the change departs from none of them, and state it in one line, naming each behaviour or part it will build, its size, its deciding factors, any floor and those designs, and, for large work at none, who or what settled its choices.
-- Before building a behaviour or part the line doesn't name, including one a review asks for, judge the whole change again and state a new line.
+- Before building a behaviour or part the line doesn't name, including one a review asks for, judge the level again, counting everything already built that those designs don't decide, and state a new line.
 - Build to them. Where you can't build to one, stop and change it as [design:approach](../approach/SKILL.md) says before departing from it. Give their paths or links, and the user's decisions since, to anyone you delegate or hand the build to.
 - At none, start without asking.
 

@@ -29,10 +29,10 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 
 ```text
 Problem: reports can only be read in the tool, so analysts retype them into spreadsheets.
-Goals: an analyst opens a report in their own tools without retyping it, on demand or by mail on a schedule.
+Goals: an analyst opens a report in their own tools without retyping it, one at a time, in bulk or saved nightly.
 Non-goals: importing edited reports back.
-Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact, and a scheduled export arrives by mail.
-Level: brief (exports a report, schedules exports and mails them; large, the file format is open; reverts cleanly, B1).
+Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact, `--all` writes one for each report, and a nightly export appears in the chosen folder.
+Level: brief (exports one report, exports them all and saves exports nightly; large, the file format is open; reverts cleanly, B1).
 Design, not requirements: "Add a csv crate and an Exporter trait".
 ```
 

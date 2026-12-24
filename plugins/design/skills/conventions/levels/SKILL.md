@@ -23,7 +23,7 @@ Count what the change will build, from its request, its "done when" lines and th
 
 - **Large**: three or more new behaviours, each something a person or program will see it do that it doesn't do today and that could ship alone; a new subsystem; or a restructuring of how several parts, such as modules, commands or services, fit together.
 - **Small**: anything else. One mechanical edit repeated, such as a rename, is small in any number of files.
-- Count a behaviour once across platforms, and again for each part it is built into separately. Tests and docs aren't behaviours.
+- Count a behaviour once however many platforms or places the same addition repeats in, and again for each part that needs its own way of doing it: "recover after a crash" is two when an import restarts and a session resumes. Leave out tests and docs, such as a page that states a limit.
 
 ### Levels
 
@@ -41,7 +41,7 @@ Count what the change will build, from its request, its "done when" lines and th
 - A change whose whole approach the user stated or agreed in conversation needs no brief, unless the user asked for or confirmed one or a floor requires one; record the decision in its work item or pull request.
 - Judge the level yourself from the table, at or above every floor, and state it as [design:preflight](../preflight/SKILL.md) says.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. A small change to code built from one is level none and meets its floor, while it keeps that code's current approach and adds no effect under B1, B3 or B5. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
+- A floor is a minimum level for what a change builds or touches, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. A small change to code built from one that adds no new behaviour is level none and meets its floor, while it keeps that code's current approach and adds no effect under B1, B3 or B5. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 
@@ -53,7 +53,7 @@ Count what the change will build, from its request, its "done when" lines and th
 
 ### Changing level
 
-- When the work outgrows its level line, as `design:preflight` says, judge its size and level again, counting what is already built.
+- When the work outgrows its level line, as `design:preflight` says, judge its size and level again.
 - When the work turns out to meet a higher level's row, stop and propose that level, naming what you found. Once it is confirmed, return to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page, accepted again on its own.
 - Lower a level only with the user's confirmation; documents already accepted stay.
 - A changed approach at the same level keeps the level and rewrites the design, as `design:approach` says.

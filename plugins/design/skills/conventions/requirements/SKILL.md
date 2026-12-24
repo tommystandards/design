@@ -19,7 +19,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Blast radius and proposed level**, naming what the change will build, its size and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
-- Keep requirements to the what, with a code block of what its users will meet, such as the command, its output or a setting, where that tells it better than words. Modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
+- Keep requirements to the what, with a code block of what its users will meet, such as the command, its output or a setting, where that tells it better than words. Modules, types, libraries and files its users don't meet belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
 - Fit a full level's requirements on two pages, counted as `design:approach` counts a design. A brief's are the first half of its page, a few bullets under each part.
 - Requirements are accepted as `design:levels` says, and take the status words of `design:approach` and its rules for a page once built or dropped.
 

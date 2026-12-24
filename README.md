@@ -44,8 +44,8 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 
 | Skill | Kind | What it covers |
 | --- | --- | --- |
-| [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by what the change is and its blast radius; where the pages live; who chooses; acceptance; changing level |
-| [`design:preflight`](plugins/design/skills/conventions/preflight/SKILL.md) | Convention | The one line that states a change's level before its first edit, and following and passing on the accepted designs it builds, always in an agent's instructions where its tooling reads `always-on` |
+| [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by the size of what the change builds and its blast radius, never its work item's type; where the pages live; who chooses; acceptance; changing level |
+| [`design:preflight`](plugins/design/skills/conventions/preflight/SKILL.md) | Convention | The one line that states a change's level before its first edit and again when the work outgrows it, and following and passing on the accepted designs it builds, always in an agent's instructions where its tooling reads `always-on` |
 | [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why of a change, and the vision |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and freezing it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |

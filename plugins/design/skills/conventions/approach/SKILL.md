@@ -12,7 +12,7 @@ Owns what a design is and contains at each level, its status words, linking the 
 
 ### Contents
 
-- Open a full design with its **high-level design**: how it works in a few lines, not its problem or goals; its main diagram, where it has one; and one row for each decision that is B1 no, B3 yes or B5 yes in `design:levels`, changes what a user sees, costs money or reverses a principle or accepted decision. None of these sits only in the detail below, which agrees with the high-level design.
+- Open a full design with its **high-level design**: how it works in a few lines, not its problem or goals; its main diagram, or why it has none; and one row for each decision that is B1 no, B3 yes or B5 yes in `design:levels`, changes what a user sees, costs money or reverses a principle or accepted decision. None of these sits only in the detail below, which agrees with the high-level design.
 - A full design covers each of these in plain words, with a reason beside every part, rule and decision, laid out as the project's documentation convention says:
   - **The boundary**: what is inside the change, what is outside it, and what it talks to.
   - **The plan**: the mechanism, with each rule and why it holds.
@@ -25,7 +25,7 @@ Owns what a design is and contains at each level, its status words, linking the 
   - **The open questions**, each with someone who will answer it.
   - **The status**, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
 - Link the requirements, which alone state the why.
-- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines: a table of facts, the requirements, the approach, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them.
+- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines, not counting its main diagram with the diagram's table and spec: a table of facts, the main diagram or why it has none, the requirements, the approach, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them.
 - Answer, in the design, the design checklist of every plugin the repository selects, such as `rust:design-checklist`. A brief answers the items the change touches, one line each, and says "unchanged" for the rest in one line. A full design answers every item or says why it doesn't apply.
 
 ### Status
@@ -58,4 +58,4 @@ A later bug fix changes the code, and that README where behaviour changes.
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that a full design's high-level design holds every decision listed for it and the detail contradicts none of it; that a pull request editing a design says what changed as "Changing the plan" asks; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that the docs match the code as built; that each page whose last part shipped was marked Built; and that no change edited a Built page.
+Check that a design covers what its level needs, has its main diagram or says why it has none, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed, Accepted or Built; that a full design's high-level design holds every decision listed for it and the detail contradicts none of it; that a pull request editing a design says what changed as "Changing the plan" asks; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; that the docs match the code as built; that each page whose last part shipped was marked Built; and that no change edited a Built page.

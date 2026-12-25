@@ -13,7 +13,7 @@ flowchart TB
     User([User]):::outside
     Agent([Agent]):::outside
     subgraph Pub[tommystandards/design]
-        Skills[The design plugin's conventions and task]:::inside
+        Skills[The design plugin's conventions and tasks]:::inside
     end
     Layers[Other selected plugins]:::outside
     Repo[Where the project keeps designs]:::outside
@@ -49,6 +49,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why of a change, and the vision |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and freezing it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |
+| [`design:review`](plugins/design/skills/tasks/review/SKILL.md) | Task | What a review of requirements or a design looks for beyond the client's built-in review |
 
 ## What is not here
 
@@ -57,7 +58,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 
 ## Layout
 
-This repository follows the [publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out). The `design` plugin lives at `plugins/design/`, with conventions in `skills/conventions/` and the task in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
+This repository follows the [publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out). The `design` plugin lives at `plugins/design/`, with conventions in `skills/conventions/` and tasks in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
 
 ## Contributing
 

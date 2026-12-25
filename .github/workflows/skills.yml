@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: tommystandards/plugin-template@fc569c9afb873e4aa0c344ef678ea5a531982461
+      - uses: tommystandards/plugin-template@990f787389ab9c23fce222ad368af2aab390902a
         with:
           select: |
             agent

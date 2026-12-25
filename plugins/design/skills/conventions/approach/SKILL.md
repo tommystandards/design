@@ -1,6 +1,8 @@
 ---
 name: approach
 description: Use when writing, reviewing or updating a design, checking its status, or building or finishing code that follows an accepted design.
+metadata:
+  covers-files: ["designs/**/*.md"]
 ---
 
 # Design approach

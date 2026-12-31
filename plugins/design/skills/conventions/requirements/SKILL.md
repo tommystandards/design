@@ -2,7 +2,7 @@
 name: requirements
 description: "Use when writing or reviewing requirements, acceptance criteria or a vision page: the what and why of a change or product."
 metadata:
-  covers-files: ["designs/**/requirements.md"]
+  covers-files: ["designs/*.md", "designs/**/requirements.md", "VISION.md"]
 ---
 
 # Requirements

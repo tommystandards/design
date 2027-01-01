@@ -1,6 +1,8 @@
 ---
 name: write
 description: Use when starting or resuming any change, to take it from its level through requirements, design, review and acceptance, then build it in steps that document what shipped.
+metadata:
+  covers-files: ["designs/**/*.md"]
 ---
 
 # Write requirements and a design

@@ -1,6 +1,8 @@
 ---
 name: levels
 description: Use when starting any change, before its first edit, to choose whether it needs no design, a brief or a full design, and again whenever its level may change mid-work.
+metadata:
+  covers-files: ["designs/**/*.md"]
 ---
 
 # Design levels

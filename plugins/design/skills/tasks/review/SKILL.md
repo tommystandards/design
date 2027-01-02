@@ -1,6 +1,10 @@
 ---
 name: review
 description: Use when reviewing a requirements page or a design, such as a brief or a page under designs/, alone or in a pull request, or reviewing one again after its fixes.
+metadata:
+  covers-moments: [review]
+  loads-on: {run: gh pr diff 12}
+  not-on: {run: gh pr view 12}
 ---
 
 # Review requirements or a design

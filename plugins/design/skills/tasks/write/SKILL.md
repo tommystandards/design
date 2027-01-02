@@ -1,6 +1,10 @@
 ---
 name: write
 description: Use when starting or resuming any change, to take it from its level through requirements, design, review and acceptance, then build it in steps that document what shipped.
+metadata:
+  covers-new-files: ["designs/**/*.md"]
+  loads-on: {create: designs/export.md}
+  not-on: {write: designs/export.md}
 ---
 
 # Write requirements and a design

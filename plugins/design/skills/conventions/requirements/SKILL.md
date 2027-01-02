@@ -3,6 +3,8 @@ name: requirements
 description: "Use when writing or reviewing requirements, acceptance criteria or a vision page: the what and why of a change or product."
 metadata:
   covers-files: ["designs/*.md", "designs/**/requirements.md", "VISION.md"]
+  loads-on: {write: designs/export/requirements.md}
+  not-on: {write: designs/export/design.md}
 ---
 
 # Requirements

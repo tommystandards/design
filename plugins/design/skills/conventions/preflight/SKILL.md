@@ -2,7 +2,9 @@
 name: preflight
 description: Use when starting, resuming, building, delegating or handing off any change, to state its design level before the first edit and follow the accepted designs it builds.
 metadata:
-  always-on: true
+  covers-moments: [plan]
+  loads-on: {write: src/export.rs}
+  not-on: {run: cargo test}
 ---
 
 # Preflight
